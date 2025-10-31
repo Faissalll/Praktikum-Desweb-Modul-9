@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000000; /* latar hitam */
+  color: #ffffff;      /* teks putih */
+  font-family: Arial, sans-serif;
+}
+
+#app {
+  min-height: 100vh; /* penuh tinggi viewport */
+  display: flex;
+  align-items: center;    /* vertikal center */
+  justify-content: center; /* horizontal center */
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+  background: transparent;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: #ffffff; /* link putih */
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: rgba(255,255,255,0.06); /* hover putih transparan */
+  }
+}
+
+@media (min-width: 1024px) {
+  #app {
+    display: flex;
+    padding: 0 2rem;
+  }
+}
